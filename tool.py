@@ -52,7 +52,7 @@ def port_scanner():
             print(RED + f"port {port} is closed" + RESET)
             closed_ports += 1
     
-        print("\n" + YELLOW + "====== Scan Summary ======" + RESET)
+    print("\n" + YELLOW + "====== Scan Summary ======" + RESET)
     print(GREEN + f"Open ports   : {open_ports}")
     print(RED + f"Closed ports : {closed_ports}")
     print(YELLOW + f"Total ports  : {len(ports)}")
